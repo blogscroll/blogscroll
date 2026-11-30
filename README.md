@@ -6,7 +6,7 @@ An open directory of personal sites and blogs, maintained entirely on GitHub.
 
 ## 🏗 What is this?
 
-This project was created by [Den Delimarsky](https://den.dev/) in an effort to bring attention to little [digital gardens](https://maggieappleton.com/garden-history) and personal corners of the internet that people maintain outside, well - walled gardens.
+This project was created by [Den](https://den.dev/) in an effort to bring attention to little [digital gardens](https://maggieappleton.com/garden-history) and personal corners of the internet that people maintain outside, well - walled gardens.
 
 A few years back, I found that I really enjoy reading people's personal stories and discovering their work outside social networks. However, as it turns out there is no one place that I can visit to see what people are building, so I decided to whip this page up myself.
 
