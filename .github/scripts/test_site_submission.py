@@ -367,10 +367,10 @@ class PullRequestTests(unittest.TestCase):
         self.assertEqual(ss.pr_entries(gh, PR, files), [])
 
     def test_host_rule_applies_only_when_the_favicon_changes(self):
-        icon = 'favicon = "https://assets.den.dev/'  # a listed entry with its favicon on another host
+        icon = 'favicon = "https://i0.wp.com/jeffsandquist.com/'  # a listed entry with its favicon on another host
         self.assertIn(icon, TECH)
-        renamed = self.entries(TECH.replace('title = "Den Delimarsky"', 'title = "Den D."', 1))
-        self.assertEqual([(e.key, e.sub.errors) for e in renamed], [("dendev", [])])
+        renamed = self.entries(TECH.replace('title = "Jeff Sandquist"', 'title = "Jeff S."', 1))
+        self.assertEqual([(e.key, e.sub.errors) for e in renamed], [("jeffsandquistcom", [])])
         moved = self.entries(TECH.replace(icon, 'favicon = "https://cdn.other.net/', 1))
         self.assertIn("same host name", moved[0].sub.errors[0])
 

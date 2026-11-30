@@ -1,8 +1,8 @@
 [blogs]
     [blogs.dendev]
-    title = "Den Delimarsky"
+    title = "Den"
     url = "https://den.dev"
-    favicon = "https://assets.den.dev/images/icon/apple-touch-icon.png"
+    favicon = "https://den.dev/icons/apple-touch-icon.png"
     updated = "2024-09-01T14:00:00Z"
 
     [blogs.daringfireballnet]
